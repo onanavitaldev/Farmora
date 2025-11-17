@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="fr-FR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <meta property="og:image" content="public/img/logo">
+    <meta property="og:description" content="">
+    <meta name="robots" content="index,follow">
+
+
+    <meta property="og:title" content="">
+    <meta property="og:description" content="">
+    <meta property="og:image" content="">
+    <meta property="og:url" content="">
+    <meta property="og:type" content="website">
+
+    <!-- Link -->
+    <link rel="shortcut icon" href="public/img/icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="public/css/main.css">
+    <link rel="stylesheet" href="public/css/animate.css">
+    <link rel="stylesheet" href="public/css/tailwind.css">
+
+    <!-- CDN -->
+    <link href="https://fonts.googleapis.com/css2?family=Faculty+Glyphic:wght@400" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Questrial&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <!-- <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script> -->
+    <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!-- Title -->
+    <title>Farmora ― Bringing Innovation to Your Farming Journey</title>
+
+    <!-- CSS -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        #banner h1 {
+            font-size: 80px;
+        }
+        #imaga{height:60vh;}
+        #img_company {height:70vh;}
+
+        /* Mobile */
+        @media screen and (max-width: 600px) {
+            body {
+                overflow-x: hidden;
+            }
+            #nav, #navbar {
+                width: 330px;
+                padding-top: 15px;
+                padding-bottom: 15px;
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+            #banner {
+                background-position: center;
+                height: 100vh;
+            }
+            #banner #content h1 {
+                font-size: 40px;
+                margin-top: 80px;
+            }
+            #img_company {height:40vh;}
+            #screen {
+                display: none;
+            }
+            #marketing h1 {
+                font-size: 35px;
+            }
+            #Card_Bank {width:200px;}
+            #imaga {
+                height: 25vh;
+            }
+            .testimonials #card {width:355px;}
+            .testimonials #card:nth-child(1) {
+                transform: rotate(360deg);
+            }
+            .testimonials #card:nth-child(3) {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar Blur -->
+    <header class="flex justify-between" style="z-index:1000;">
+        <div class="flex align-middle items-center gap-8 mt-6 pr-4 pl-4 fixed top-4 sm:top-8 rounded-full sm:rounded-full p-0 sm:p-3 sm:pl-10 sm:pr-10" style="z-index:1000;" id="nav">
+            <a class="block text-2xl text-white" href="#">
+                <b>Farmo</b>ra
+            </a>
+            <!-- Link -->
+            <div class="flex flex-1 items-center align-middle justify-end md:justify-between">
+                <nav aria-label="Global" class="hidden md:block">
+                    <ul class="flex align-middle items-center gap-6">
+                        <li>
+                            <a class="text-[17px] text-white transition hover:text-gray-500/75" href="#">Home</a>
+                        </li>
+                        <li>
+                            <a class="text-[17px] text-white transition hover:text-gray-500/75" href="#">MarketPlace</a>
+                        </li>
+                        <li>
+                            <a class="text-[17px] text-white transition hover:text-gray-500/75" href="#">Blog</a>
+                        </li>
+                        <li>
+                            <a class="text-[17px] text-white transition hover:text-gray-500/75"
+                                href="#">Community</a>
+                        </li>
+                    </ul>
+                </nav>
+                <!-- Button -->
+                <div class="flex items-center gap-4">
+                    <div class="sm:flex sm:gap-4">
+                        <a class="hidden rounded-full btn bg-transparent border border-gray-200 px-6 py-3 text-sm font-medium text-white hover:text-white transition hover:bg-[var(--one-color)] sm:block" href="#">
+                            <span class="flex align-middle items-center gap-1">
+                                <b>Log In</b>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    class="lucide lucide-arrow-up-right-icon lucide-arrow-up-right">
+                                    <path d="M7 7h10v10" />
+                                    <path d="M7 17 17 7" />
+                                </svg>
+                            </span>
+                        </a>
+                    </div>
+
+                    <button class="block transition md:hidden" id="open" onclick="openMenu();">
+                        <span class="sr-only">Toggle menu</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#fff"
+                            stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-menu-icon lucide-menu">
+                            <line x1="4" x2="20" y1="12" y2="12" />
+                            <line x1="4" x2="20" y1="6" y2="6" />
+                            <line x1="4" x2="20" y1="18" y2="18" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Nav Solid -->
+    <header class="flex justify-between" style="z-index:1000;">
+        <div class="flex align-middle items-center gap-8 pr-4 pl-4 fixed top-0 sm:top-0 rounded-none p-0 sm:p-3 sm:pl-10 sm:pr-10" style="z-index:1000;background-color:#000;display:none;" id="navbar_black">
+            <a class="block text-2xl text-white" href="#">
+                <b>Farmo</b>ra
+            </a>
+            <!-- Link -->
+            <div class="flex flex-1 items-center align-middle justify-end md:justify-between">
+                <nav aria-label="Global" class="hidden md:block">
+                    <ul class="flex align-middle items-center gap-6">
+                        <li>
+                            <a class="text-[17px] text-white transition hover:text-gray-500/75" href="#">Home</a>
+                        </li>
+                        <li>
+                            <a class="text-[17px] text-white transition hover:text-gray-500/75" href="#">MarketPlace</a>
+                        </li>
+                        <li>
+                            <a class="text-[17px] text-white transition hover:text-gray-500/75" href="#">Blog</a>
+                        </li>
+                        <li>
+                            <a class="text-[17px] text-white transition hover:text-gray-500/75"
+                                href="#">Community</a>
+                        </li>
+                    </ul>
+                </nav>
+                <!-- Button -->
+                <div class="flex items-center gap-4">
+                    <div class="sm:flex sm:gap-4">
+                        <a class="hidden rounded-full btn bg-transparent border border-gray-200 px-6 py-3 text-sm font-medium text-white hover:text-white transition hover:bg-[var(--one-color)] sm:block" href="#">
+                            <span class="flex align-middle items-center gap-1">
+                                <b>Log In</b>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    class="lucide lucide-arrow-up-right-icon lucide-arrow-up-right">
+                                    <path d="M7 7h10v10" />
+                                    <path d="M7 17 17 7" />
+                                </svg>
+                            </span>
+                        </a>
+                    </div>
+
+                    <button class="block transition md:hidden" id="open" onclick="openMenu();">
+                        <span class="sr-only">Toggle menu</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-menu-icon lucide-menu">
+                            <line x1="4" x2="20" y1="12" y2="12" />
+                            <line x1="4" x2="20" y1="6" y2="6" />
+                            <line x1="4" x2="20" y1="18" y2="18" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Menu -->
+    <div id="app">
+        <div style="display:none;z-index:1000;animation:fadeInLeft 1s" id="mega-menu-full"
+            v-bind:class="{'hidden': !isMenuOpen}"
+            class="bg-black fixed top-0 bottom-0 items-center justify-between font-medium w-full md:flex md:w-auto md:order-1 pt-20"
+            style="z-index:1000;">
+            <ul
+                class="flex flex-col justify-between align-middle items-center text-gray-100 p-4 md:p-0 mt-4 md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0">
+                <li style="animation: fadeInDown 1s;">
+                    <button onclick="closeMenu()" id="closeMenu" @click="closeMenu" type="button"
+                        class="rounded-full outline-none inline-flex items-center p-2 w-10 h-10 justify-center text-sm md:hidden" aria-controls="navbar-cta" aria-expanded="false" style="background-color:var(--main-color);">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="#000"
+                            stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-x">
+                            <path d="M18 6 6 18" />
+                            <path d="m6 6 12 12" />
+                        </svg>
+                    </button>
+                </li>
+                <br>
+                <li>
+                    <a href="home.html"
+                        class="block py-2 px-3 text-white text-3xl hover:text-4xl md:p-0"
+                        style="animation:fadeInRight 0.7s;">Home</a>
+                </li>
+                <li>
+                    <a href="#"
+                        class="block py-2 px-3 text-white text-3xl hover:text-4xl md:p-0"
+                        style="animation:fadeInRight 0.9s;">MarketPlace</a>
+                </li>
+                <li>
+                    <a href="#"
+                        class="block py-2 px-3 text-white text-3xl hover:text-4xl md:p-0"
+                        style="animation:fadeInRight 1.5s;">Blog</a>
+                </li>
+                <li>
+                    <a href="#"
+                        class="block py-2 px-3 text-white text-3xl hover:text-4xl md:p-0"
+                        style="animation:fadeInRight 1.5s;">Community</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Banner -->
+    <section class="flex justify-between sm:mt-auto" id="banner">
+        <div class="max-w-4xl">
+            <div class="pt-20 sm:pt-56 pb-20 flex flex-wrap justify-around text-left" id="content">
+                <div class="block sm:p-auto p-6">
+                    <span class="rounded-full py-3 px-4 text-white mb-10" id="info">
+                        Sustenance Farming Tech
+                    </span>
+                    <br><br>
+                    <h1 class="text-5xl text-white font-extrabold leading-none"
+                        style="font-family:var(--font);animation:fadeInDown 1s">
+                        Bringing Innovation to Your Farming Journey
+                    </h1>
+                    <p class="mt-10 text-white text-1xl sm:text-[19px]">
+                        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nam illum eius, quod, tenetur placeat consequuntur maiores sunt ea, nisi distinctio et atqu.
+                    </p>
+                    <div class="flex justify-between">
+                        <a href="#" class="flex mt-8 btn text-black px-6 py-2 text-sm font-medium rounded-full text-center">
+                            <span class="flex align-middle items-center gap-2">
+                                Get started
+                                <span class="bg-black rounded-full p-2 -mr-4">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                    viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round"
+                                    class="lucide lucide-arrow-up-right-icon lucide-arrow-up-right">
+                                    <path d="M7 7h10v10" />
+                                    <path d="M7 17 17 7" />
+                                </svg>
+                                </span>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <br>
+
+    <!-- Company -->
+    <section class="pt-4 p-4 sm:p-10" id="company">
+        <p class="flex flex-wrap gap-4">
+            <span class="btn px-6 py-3 text-sm text-black border border-white text-center rounded-full py-2 px-6">
+                About
+            </span>
+            <span class="px-6 py-3 text-sm text-black bg-white border border-gray-400 text-center rounded-full py-2 px-6">
+                Journey
+            </span>
+            <span class="px-6 py-3 text-sm text-black bg-white border border-gray-400 text-center rounded-full py-2 px-6">
+                Vision
+            </span>
+            <span class="px-6 py-3 text-sm text-black bg-white border border-gray-400 text-center rounded-full py-2 px-6">
+                Mission
+            </span>
+        </p>
+        <br>
+        <div class="grid grid-cols-1 sm:grid-cols-2 flex-wrap align-middle items-center gap-6 sm:gap-20">
+            <div class="block">
+                <h2 class="text-1xl sm:text-2xl" style="line-height:1.2;">
+                    <span class="text-black">
+                        Who we are at Farmora
+                    </span>
+                </h2>
+            </div>
+            <div class="block max-w-6xl">
+                <p class="text-black text-3xl sm:text-4xl">
+                    With years of expertise in both farming and tech, we're committed to helping farmers grow smarter and achieve better yields. Togetter, we're shaping the future of farming for a more sustainable world.
+                </p>
+                <br>
+                <p class="text-gray-500">
+                    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quisquam harum dolores nulla mollitia consequuntur provident nesciunt sunt nemo, fuga fugit iusto tempore praesentium.
+                </p>
+                <br><br>
+                <a href="#" class="py-3 px-6 rounded-full text-black border border-gray-400 hover:bg-black hover:text-white hover:border-black">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="pt-4 p-2 sm:p-2 mt-10 mb-40" id="feature">
+        <!-- Card -->
+        <div class="items mt-10">
+            <div class="flex flex-wrap justify-center items-center align-middle gap-4 p-2">
+                <a href="#" class="group relative block w-full sm:w-64" id="card">
+                    <div class="absolute right-0 left-0 bottom-0 mb-4 p-8"></div>
+                </a>
+                <a href="#" class="group relative block w-full sm:w-64" id="card">
+                    <div class="absolute top-0 right-0 left-0 mt-4 p-6">
+                        <h3 class="text-6xl sm:text-4xl text-white">
+                            <b>10+</b>
+                        </h3>
+                    </div>
+                    <div class="absolute right-0 left-0 bottom-0 mb-4 p-6">
+                        <h2 class="text-2xl sm:text-2xl text-white font-medium text-left">
+                            Years of Agricultural Innovation
+                        </h2>
+                        <p class="text-gray-400 text-sm mt-4">
+                            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Numquam maiores. Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga expedita ex repudiandae voluptas hic pariatur, voluptatibus tempora sed inventore.
+                        </p>
+                    </div>
+                </a>
+                <a href="#" class="group relative block w-full sm:w-64" id="card">
+                    <div class="absolute right-0 left-0 bottom-0 mb-4 p-8"></div>
+                </a>
+                <a href="#" class="group relative block w-full sm:w-64" id="card">
+                    <div class="absolute top-0 right-0 left-0 mt-4 p-6">
+                        <h3 class="text-6xl sm:text-4xl text-black font-extrabold">
+                            <b>85%</b>
+                        </h3>
+                    </div>
+                    <div class="absolute right-0 left-0 bottom-0 mb-4 p-6">
+                        <h2 class="text-2xl sm:text-2xl text-black font-medium text-left">
+                            Customer Satisfaction Rate
+                        </h2>
+                        <p class="text-black text-sm mt-4">
+                            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Numquam maiores. Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga expedita ex repudiandae voluptas hic pariatur, voluptatibus tempora sed inventore.
+                        </p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- End -->
+    <section class="pt-20 sm:pt-40 pb-40 bg-black" id="download">
+        <div class="flex flex-wrap justify-center">
+            <div class="block">
+                <h1 class="font-extrabold text-black text-center text-4xl sm:text-6xl" style="line-height:1.3;">
+                    <span class="text-white">Bringing Innovation to Your</span> <br>
+                    <span style="color:var(--main-color);">Farming Journey</span>
+                </h1>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black">
+        <div class="px-4 pt-20 mx-auto sm:max-w-full md:max-w-full lg:max-w-full md:px-64 lg:px-8 rounded-lg" id="content">
+            <div class="grid gap-10 row-gap-6 mb-8 sm:grid-cols-2 lg:grid-cols-5 mb-32">
+                <div class="sm:col-span-2">
+                    <a href="#" aria-label="Go home" title="Company" class="inline-flex items-center text-white text-2xl sm:text-3xl">
+                        <b>Farmo</b>ra
+                    </a>
+                    <div class="mt-6 lg:max-w-sm">
+                        <p class="text-1xl text-white">
+                            Farmora ― Bringing Innovation to Your Farming Journey
+                        </p>
+                    </div>
+                </div>
+                <div class="space-y-2 text-sm">
+                    <p class="text-base sm:text-1xl mb-4 font-bold tracking-wide uppercase" style="color:#3c3c3c;">Company</p>
+                    <div class="block">
+                        <p class="mb-2"><a href="#" class="text-gray-100">About us</a></p>
+                        <p class="mb-2"><a href="#" class="text-gray-100">Office</a></p>
+                        <p class="mb-2"><a href="#" class="text-gray-100">Annual Rapport</a></p>
+                        <p class="mb-2"><a href="#" class="text-gray-100">ShareHolder</a></p>
+                        <p class="mb-2"><a href="#" class="text-gray-100">Code of Conduct</a></p>
+                    </div>
+                </div>                
+                <div class="space-y-2 text-sm">
+                    <p class="text-base sm:text-1xl mb-4 font-bold tracking-wide uppercase" style="color:#3c3c3c;">Feature</p>
+                    <div class="block">
+                        <p class="mb-2"><a href="#" class="text-gray-100">Split Bill</a></p>
+                        <p class="mb-2"><a href="#" class="text-gray-100">Smart Wallet</a></p>
+                        <p class="mb-2"><a href="#" class="text-gray-100">Savings</a></p>
+                        <p class="mb-2"><a href="#" class="text-gray-100">Pay in 4</a></p>
+                        <p class="mb-2"><a href="#" class="text-gray-100">International Transfer</a></p>
+                    </div>
+                </div>
+                <div class="space-y-2 text-sm">
+                    <p class="text-base sm:text-1xl mb-4 font-bold tracking-wide uppercase" style="color:#3c3c3c;">Career</p>
+                    <div class="block">
+                        <p class="mb-2"><a href="#" class="text-gray-100">Careers</a></p>
+                        <p class="mb-2"><a href="#" class="text-gray-100">Culture</a></p>
+                        <p class="mb-2"><a href="#" class="text-gray-100">Diversity</a></p>
+                        <p class="mb-2"><a href="#" class="text-gray-100">Internship</a></p>
+                        <p class="mb-2"><a href="#" class="text-gray-100">Talent Programmes</a></p>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="flex flex-col-reverse justify-between pt-5 pb-10 lg:flex-row">
+                <p class="text-sm text-gray-100">
+                    ©Farmora 2025, All Rights Reserved.
+                </p>
+                <ul class="flex flex-col mb-3 space-y-2 lg:mb-0 sm:space-y-0 sm:space-x-5 sm:flex-row">
+                    <li>
+                        <span class="text-gray-300">Designed By</span>
+                        <a href="https://wa.me/237620828497?text=Bonjour / Bonsoir, comment allez-vous? Je voudrais qu'on discute par rapport à mon projet de site web. Merci d'avance !" class="text-sm text-gray-100 underline" style="color:var(--main-color);" title="Cliquez ICI.">Vital</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.6.14/dist/vue.js" defer></script>
+    <script>
+        new Vue({
+            el: '#app',
+            data() {
+                return {
+                    isMenuOpen: false // On initialise le menu comme ouvert
+                };
+            },
+            methods: {
+                closeMenu() {
+                    // Appliquez l'animation fadeInLeft sur le menu
+                    let menu = document.getElementById("mega-menu-full");
+
+                    // Ajouter l'animation de fermeture
+                    menu.style.animation = "fadeInLeft 1s";
+
+                    // Attendre la fin de l'animation avant de cacher le menu
+                    setTimeout(() => {
+                        menu.style.display = "none"; // Cache le menu après l'animation
+                    }, 1000); // 1000 ms correspond à la durée de l'animation
+                }
+            }
+        });
+
+        function openMenu() {
+            let icon = document.getElementById("open");
+            let menu = document.getElementById("mega-menu-full");
+
+            icon.addEventListener("click", function () {
+                menu.style.display = "block";
+                menu.style.animation = "fadeInLeft 1s"; // Animation pour l'ouverture du menu
+            });
+        }
+        function closeMenu() {
+            let icon = document.getElementById("closeMenu");
+            let menu = document.getElementById("mega-menu-full");
+
+            icon.addEventListener("click", function () {
+                menu.style.animation = "fadeInLeft 1s";
+
+                setTimeout(() => {
+                    menu.style.animation = "fadeInLeft 1s";
+                    menu.style.display = "none";
+                }, 1000);
+            });
+        }
+    </script>
+</body>
+</html>

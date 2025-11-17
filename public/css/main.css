@@ -1,0 +1,133 @@
+:root {
+    --main-color: #8fe920;
+    --font: Faculty Glyphic;
+    --radius: 1px;
+}
+
+*,html {
+    font-family: var(--font);
+    scroll-behavior: smooth;
+}
+*::selection {
+    background-color: #000;
+    color: #fff;
+}
+
+body {
+    background-color: #fff;
+    font-family: var(--font);
+    scroll-behavior: smooth;
+}
+
+.btn {
+    background-color: var(--main-color);
+    transition:  all 0.2s ease-in 0s;
+}
+.btn:hover {
+    background-color: #000;
+    color: #fff;
+}
+#info {
+    background: rgba(255, 255, 255, 0.062);
+    border: 1xp solid #ddd;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+/* Nav */
+#nav {
+    width: 100%;
+    /* background: rgba(255, 255, 255, 0.062);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); */
+}
+#nav li a {
+    transition: all 0.2s ease-in 0s;
+}
+#nav li a:hover {
+    color: #000;
+}
+
+/* Banner */
+#banner {
+    background-image: url('../img/img\ \(4\).jpg');
+    background-attachment: fixed;
+    background-size: cover;
+    height: 100vh;
+}
+
+/* Features */
+#features_img {
+    box-shadow: 12px 20px 40px 20px rgba(78, 116, 255, 0.374);
+}
+ #feature #card {
+    /* background-image: linear-gradient(to top, rgba(0, 0, 0, 0.946) 55%, rgba(0, 0, 0, 0.033)),
+    url('../img/piste.jpg'); */
+    background-size: cover;
+    border-radius: 22px;
+    height: 350px;
+    transition: all 0.2s ease-in 0s;
+}
+#feature #card:hover {
+    opacity: 0.9;
+    transform: translateY(-10px);
+}
+
+#feature #card:nth-child(2) {
+    /* background-image: linear-gradient(to top, rgba(0, 0, 0, 0.946) 55%, rgba(0, 0, 0, 0.033)),
+    url('../img/img\ \(8\).jpeg'); */
+    background-color: #000;
+}
+#feature #card:nth-child(1) {
+    background-image: linear-gradient(to top, rgba(0, 0, 0, 0.112)55%, rgba(0, 0, 0, 0.033)),
+    url('../img/img\ \(1\).jpg');
+}
+#feature #card:nth-child(4) {
+    /* background-image: linear-gradient(to top, rgba(0, 0, 0, 0.946) 55%, rgba(0, 0, 0, 0.033)),
+    url('../img/img\ \(8\).jpeg'); */
+    background-color: var(--main-color);
+}
+#feature #card:nth-child(3) {
+    background-image: linear-gradient(to top, rgba(0, 0, 0, 0.112)55%, rgba(0, 0, 0, 0.033)),
+    url('../img/img\ \(3\).jpg');
+}
+
+/* Clients */
+#clients_options #content {
+    background-image: linear-gradient(#01040f, #010716);
+}
+#clients_options h1 {
+    font-size: 60px;
+}
+
+
+/* Testimonials */
+.testimonials #card {
+    border-style: solid;
+    border: 1px solid #000;
+    width: 380px;
+    margin-bottom: 35px;
+    transition: all 0.3s ease-in 0s;
+}
+.testimonials #card:hover {
+    border-style: double;
+    border: 1px solid #000;
+    box-shadow: 20px 10px 15px 10px rgba(0, 0, 0, 0.105);
+}
+.testimonials #card:nth-child(1) {
+    transform: rotate(-10deg);
+}
+.testimonials #card:nth-child(3) {
+    transform: rotate(10deg);
+}
+.testimonials #card:nth-child(1):hover {
+    transform: rotate(360deg);
+}
+.testimonials #card:nth-child(3):hover {
+    transform: rotate(360deg);
+}
+
+/* Footer */
+footer {
+    background-color: #000;   
+}
